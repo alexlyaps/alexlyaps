@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi, I'm Aleksandr 👋
+
+**Frontend Engineer (React / Vue / Next.js)**  
+Belgrade, Serbia | Open to remote  
+
+- 5+ years building scalable, user-focused web apps  
+- Expert in **React**, **Vue**, **Next.js**, **TypeScript**  
+- Focused on **performance**, **a11y**, and maintainable frontend architecture  
+
+📫 [LinkedIn](https://www.linkedin.com/in/alex-liapunov-front) | [Email](mailto:liapunov@gmail.com) | [Telegram](https://t.me/aleks_frontend)
 
 <!--
 **alexlyaps/alexlyaps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
